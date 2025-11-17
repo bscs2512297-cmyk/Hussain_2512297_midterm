@@ -1,0 +1,25 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.side{
+    width: 150px;
+    background-color: antiquewhite;
+    height: 200px;
+    border: 2px solid black;
+    margin-left:15px;
+    padding: 20px;
+
+}
+.side a{
+    text-decoration:none;
+    transition:0.25 ;
+    cursor:pointer;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+}
+.side a:hover{
+    text-decoration: underline;
+}
